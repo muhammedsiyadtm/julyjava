@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-10T13:07:02 IST" name="Default suite" finished-at="2026-11-10T13:07:18 IST" duration-ms="15661">
+    <groups>
+    </groups>
+    <test started-at="2026-11-10T13:07:02 IST" name="Default test" finished-at="2026-11-10T13:07:18 IST" duration-ms="15661">
+      <class name="logintestdetails.pkg.LoginTestDetails">
+        <test-method is-config="true" signature="preCondition()[pri:0, instance:logintestdetails.pkg.LoginTestDetails@139982de]" started-at="2026-11-10T13:07:02 IST" name="preCondition" finished-at="2026-11-10T13:07:11 IST" duration-ms="8310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preCondition -->
+        <test-method signature="testLogin()[pri:0, instance:logintestdetails.pkg.LoginTestDetails@139982de]" started-at="2026-11-10T13:07:11 IST" name="testLogin" finished-at="2026-11-10T13:07:18 IST" duration-ms="6722" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+        <test-method is-config="true" signature="postCondition()[pri:0, instance:logintestdetails.pkg.LoginTestDetails@139982de]" started-at="2026-11-10T13:07:18 IST" name="postCondition" finished-at="2026-11-10T13:07:18 IST" duration-ms="543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCondition -->
+      </class> <!-- logintestdetails.pkg.LoginTestDetails -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
